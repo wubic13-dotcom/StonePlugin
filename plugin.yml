@@ -1,0 +1,12 @@
+name: StonePlugin
+version: 1.0
+main: dev.stone.StonePlugin
+api-version: "1.20"
+commands:
+  stone:
+    description: Toggle "everything looks like stone" for a player
+    usage: /stone <player>
+    permission: stone.use
+permissions:
+  stone.use:
+    default: op
